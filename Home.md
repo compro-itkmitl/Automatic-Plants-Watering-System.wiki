@@ -1,4 +1,4 @@
-# Welcome to Automatic Plants Watering System
+# Full Documentation
 
 * [Installation](https://github.com/compro-itkmitl/Automatic-Plants-Watering-System/wiki/Installation)
 * [How to use](https://github.com/compro-itkmitl/Automatic-Plants-Watering-System/wiki/How-to-use)
