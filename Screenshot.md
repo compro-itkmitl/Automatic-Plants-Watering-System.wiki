@@ -6,3 +6,6 @@
 
 ## Front View
 ![](https://github.com/compro-itkmitl/Automatic-Plants-Watering-System/blob/master/images/front.png)
+
+## Side View
+![](https://github.com/compro-itkmitl/Automatic-Plants-Watering-System/blob/master/images/side.png)
