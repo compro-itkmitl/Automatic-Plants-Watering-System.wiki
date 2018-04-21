@@ -9,3 +9,6 @@
 
 ## Side View
 ![](https://github.com/compro-itkmitl/Automatic-Plants-Watering-System/blob/master/images/side.png)
+
+## Screenshot Line Notification
+![](https://github.com/compro-itkmitl/Automatic-Plants-Watering-System/blob/master/images/line_notify.png)
